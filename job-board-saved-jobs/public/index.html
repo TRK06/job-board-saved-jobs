@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f6f2" />
+    <meta name="description" content="Browse fictional early-career roles and keep track of the ones you like." />
+    <title>Launchpad — find your next opportunity</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="module" src="/app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Launchpad home">
+        <span class="brand-mark" aria-hidden="true">↗</span>
+        <span>launchpad<span class="brand-period">.</span></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a class="nav-link" href="#opportunities">Explore roles</a>
+        <a class="saved-link" href="#saved-section">
+          Saved <span id="saved-count" class="saved-count">0</span>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> A little room to grow</p>
+          <h1 id="hero-title">Your next chapter<br />starts <em>somewhere.</em></h1>
+          <p class="hero-description">Explore early-career roles from fictional teams. Find one that feels right, save it, and come back when you’re ready.</p>
+        </div>
+        <div class="hero-decoration" aria-hidden="true">
+          <span class="orbit orbit-one"></span>
+          <span class="orbit orbit-two"></span>
+          <span class="orbit orbit-three"></span>
+          <span class="sparkle sparkle-one">✳</span>
+          <span class="sparkle sparkle-two">✳</span>
+          <span class="hero-sticker">made for<br />what’s next</span>
+        </div>
+        <div class="search-panel">
+          <label for="search">Find a role</label>
+          <div class="search-control">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <input id="search" type="search" placeholder="Try a title, company or location" autocomplete="off" />
+            <span class="search-shortcut" aria-hidden="true">SEARCH</span>
+          </div>
+          <p class="search-hint">A small collection of made-up opportunities to explore.</p>
+        </div>
+      </section>
+
+      <div id="status" class="status-message" role="status" aria-live="polite"></div>
+
+      <section id="opportunities" class="list-section" aria-labelledby="jobs-heading">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">TAKE A LOOK AROUND</p>
+            <h2 id="jobs-heading">Open opportunities</h2>
+          </div>
+          <p id="jobs-count" class="section-count">Loading roles…</p>
+        </div>
+        <ul id="jobs" class="job-grid" aria-labelledby="jobs-heading"></ul>
+      </section>
+
+      <section id="saved-section" class="saved-section" aria-labelledby="saved-heading">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">KEEP THE GOOD ONES</p>
+            <h2 id="saved-heading">Your saved roles</h2>
+          </div>
+          <p id="saved-caption" class="section-count">Stored on this server</p>
+        </div>
+        <ul id="saved-jobs" class="job-grid saved-grid" aria-labelledby="saved-heading"></ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="/" aria-label="Launchpad home">
+        <span class="brand-mark" aria-hidden="true">↗</span>
+        <span>launchpad<span class="brand-period">.</span></span>
+      </a>
+      <p>A small demo board. Every role and company here is fictional.</p>
+    </footer>
+  </body>
+</html>

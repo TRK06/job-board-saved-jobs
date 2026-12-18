@@ -1,0 +1,14 @@
+{
+  "name": "job-board-saved-jobs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small job board with a persistent saved-jobs API. Node 20, no packages.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
